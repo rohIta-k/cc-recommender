@@ -1,0 +1,281 @@
+user_id,archetype,archetype_label,city,city_tier,annual_income,monthly_income,monthly_spend_total,spend_to_income_ratio,owns_vehicle,age,employment_type,credit_score,pct_groceries,pct_fuel,pct_dining,pct_travel,pct_online,pct_utilities,pct_others,preferred_card,estimated_net_benefit_inr
+U0001,homebody,Homebody,Jaipur,2,408000,34000,23500,0.69,True,32,self_employed,740,24.25,13.98,14.49,14.35,17.13,10.9,4.9,HSBC Live+,32262.96
+U0002,homebody,Homebody,Hyderabad,1,504000,42000,22200,0.528,True,28,self_employed,721,31.47,1.96,12.38,0.15,11.45,27.27,15.32,IDFC FIRST Select,42367.82
+U0003,homebody,Homebody,Indore,2,300000,25000,17000,0.682,False,33,salaried,744,31.97,1.21,6.31,13.0,20.71,18.84,7.96,IndianOil Axis Premium,29176.46
+U0004,homebody,Homebody,Coimbatore,2,408000,34000,18900,0.556,True,30,self_employed,771,21.35,7.76,3.92,6.03,26.36,29.82,4.76,IndianOil Axis Premium,28936.17
+U0005,homebody,Homebody,Bengaluru,1,312000,26000,14600,0.562,True,49,salaried,718,19.73,10.67,15.69,0.25,17.3,35.96,0.4,IndianOil Axis Premium,27795.81
+U0006,homebody,Homebody,Jaipur,2,516000,43000,24200,0.563,True,44,salaried,718,33.07,4.38,7.51,0.88,23.42,21.09,9.65,IDFC FIRST Select,42448.55
+U0007,homebody,Homebody,Delhi,1,324000,27000,14700,0.546,False,37,self_employed,772,34.46,2.0,6.78,1.51,14.39,11.12,29.74,IndianOil Axis Premium,30005.69
+U0008,homebody,Homebody,Pune,1,372000,31000,18600,0.599,True,48,salaried,748,21.93,5.04,26.89,9.46,12.26,7.86,16.56,IndianOil Axis Premium,29530.2
+U0009,homebody,Homebody,Bengaluru,1,516000,43000,26900,0.627,True,38,self_employed,711,47.01,2.57,4.4,5.82,7.08,27.05,6.07,IDFC FIRST Select,42478.51
+U0010,homebody,Homebody,Jaipur,2,324000,27000,18500,0.685,False,31,self_employed,741,38.52,2.0,1.08,2.06,19.04,22.98,14.32,IndianOil Axis Premium,30565.04
+U0011,homebody,Homebody,Bengaluru,1,312000,26000,13800,0.532,False,48,salaried,711,29.78,2.0,2.84,2.83,10.85,27.82,23.88,IndianOil Axis Premium,29204.93
+U0012,homebody,Homebody,Ahmedabad,1,492000,41000,21300,0.519,False,41,salaried,711,16.62,2.17,2.39,10.57,15.5,37.88,14.87,IndianOil Axis Premium,29733.7
+U0013,homebody,Homebody,Chandigarh,2,348000,29000,20000,0.688,False,30,salaried,732,26.57,2.0,17.6,2.81,17.97,12.41,20.64,IndianOil Axis Premium,30488.32
+U0014,homebody,Homebody,Ahmedabad,1,324000,27000,16800,0.623,False,36,salaried,667,23.3,2.0,2.69,8.13,15.99,19.83,28.06,IndianOil Axis Premium,29926.85
+U0015,homebody,Homebody,Ahmedabad,1,600000,50000,33900,0.678,False,31,salaried,674,68.9,1.73,3.18,1.36,15.39,4.87,4.57,SBI Prime,54252.68
+U0016,homebody,Homebody,Pune,1,360000,30000,18700,0.625,False,28,self_employed,708,47.54,2.0,3.51,6.14,7.27,25.36,8.18,IndianOil Axis Premium,30858.8
+U0017,homebody,Homebody,Coimbatore,2,540000,45000,26200,0.582,True,44,salaried,695,18.0,2.74,2.23,3.07,33.22,24.09,16.65,IDFC FIRST Select,42408.39
+U0018,homebody,Homebody,Ahmedabad,1,300000,25000,16800,0.671,False,51,salaried,734,18.93,2.21,5.94,0.5,37.9,8.68,25.84,IndianOil Axis Premium,29417.29
+U0019,homebody,Homebody,Kochi,2,336000,28000,14400,0.514,False,28,self_employed,697,13.95,2.0,4.69,1.74,55.0,6.48,16.14,IndianOil Axis Premium,27912.87
+U0020,homebody,Homebody,Ahmedabad,1,300000,25000,16600,0.663,True,41,salaried,682,27.4,12.02,4.14,7.87,13.46,20.95,14.16,IndianOil Axis Premium,29555.98
+U0021,homebody,Homebody,Delhi,1,672000,56000,37600,0.672,False,33,self_employed,770,25.56,2.0,11.34,2.24,27.44,15.79,15.63,SBI Prime,54305.83
+U0022,homebody,Homebody,Lucknow,2,444000,37000,20700,0.559,False,34,salaried,718,27.86,2.0,13.62,0.23,28.56,15.62,12.11,HSBC Live+,31747.9
+U0023,homebody,Homebody,Chennai,1,324000,27000,14000,0.517,True,33,salaried,727,27.53,4.64,9.32,1.78,12.57,22.03,22.13,IndianOil Axis Premium,29084.65
+U0024,homebody,Homebody,Bengaluru,1,444000,37000,18900,0.511,False,31,self_employed,682,23.01,2.0,2.34,17.79,25.88,15.36,13.62,IndianOil Axis Premium,29405.61
+U0025,homebody,Homebody,Kochi,2,468000,39000,24400,0.626,False,38,self_employed,709,22.07,2.0,2.24,0.06,53.0,10.7,9.93,IndianOil Axis Premium,30211.77
+U0026,homebody,Homebody,Bengaluru,1,708000,59000,37700,0.64,False,32,self_employed,730,16.32,2.0,2.7,9.98,10.63,37.28,21.09,SBI Prime,54246.81
+U0027,homebody,Homebody,Jaipur,2,408000,34000,23600,0.694,False,39,self_employed,690,24.0,2.0,19.06,0.12,21.19,23.72,9.91,HSBC Live+,33866.78
+U0028,homebody,Homebody,Kolkata,1,504000,42000,22900,0.546,False,37,self_employed,737,30.12,0.73,14.93,2.24,26.35,18.28,7.35,IDFC FIRST Select,42445.85
+U0029,homebody,Homebody,Nagpur,2,516000,43000,27600,0.641,True,36,salaried,707,31.84,11.74,0.43,9.56,28.05,16.8,1.58,IDFC FIRST Select,42782.79
+U0030,homebody,Homebody,Pune,1,396000,33000,20700,0.627,True,31,salaried,716,28.73,9.64,2.4,12.86,9.58,29.28,7.51,IndianOil Axis Premium,30228.8
+U0031,homebody,Homebody,Nagpur,2,444000,37000,20000,0.541,False,33,self_employed,707,18.89,2.0,6.78,4.01,31.72,19.09,17.51,IndianOil Axis Premium,29677.29
+U0032,homebody,Homebody,Chennai,1,408000,34000,20100,0.593,False,43,self_employed,781,27.51,2.0,11.32,0.35,14.52,31.08,13.22,HSBC Live+,30844.9
+U0033,homebody,Homebody,Nagpur,2,540000,45000,29600,0.658,True,41,self_employed,725,32.4,14.13,5.05,3.92,19.65,18.75,6.1,IDFC FIRST Select,42900.6
+U0034,homebody,Homebody,Chennai,1,336000,28000,15000,0.537,False,31,salaried,693,35.63,2.0,2.61,0.28,14.88,31.07,13.53,IndianOil Axis Premium,29326.3
+U0035,homebody,Homebody,Lucknow,2,348000,29000,16400,0.565,True,38,salaried,749,48.54,0.93,8.61,1.32,20.77,13.19,6.64,IndianOil Axis Premium,29980.12
+U0036,homebody,Homebody,Kochi,2,600000,50000,27500,0.551,True,43,self_employed,689,22.45,10.09,19.59,1.34,20.53,14.85,11.15,SBI Prime,54532.33
+U0037,homebody,Homebody,Mumbai,1,600000,50000,27000,0.54,True,26,salaried,732,28.09,10.11,4.62,1.57,35.13,18.64,1.84,SBI Prime,54509.6
+U0038,homebody,Homebody,Chennai,1,648000,54000,31100,0.577,True,41,self_employed,667,23.91,8.24,12.79,4.06,21.14,17.35,12.51,SBI Prime,54538.31
+U0039,road_warrior,Road Warrior,Patna,3,948000,79000,36100,0.457,True,33,self_employed,720,8.62,29.38,14.58,25.82,3.23,13.48,4.89,HDFC Bank Diners Club Privilege Credit Card,72282.33
+U0040,road_warrior,Road Warrior,Jaipur,2,600000,50000,26000,0.519,True,40,salaried,761,0.38,44.58,13.14,15.04,9.31,12.31,5.24,SBI Prime,56103.34
+U0041,road_warrior,Road Warrior,Bengaluru,1,936000,78000,49700,0.637,True,32,self_employed,778,10.79,12.55,10.42,30.98,21.38,5.82,8.06,HDFC Bank Diners Club Privilege Credit Card,75813.41
+U0042,road_warrior,Road Warrior,Mysuru,3,780000,65000,41200,0.634,False,26,self_employed,761,1.23,2.0,9.55,13.25,14.0,30.75,29.22,SBI Prime,54322.3
+U0043,road_warrior,Road Warrior,Delhi,1,540000,45000,24000,0.533,True,27,salaried,752,34.39,17.96,10.09,21.05,6.71,2.78,7.02,IDFC FIRST Select,43113.29
+U0044,road_warrior,Road Warrior,Bhopal,3,960000,80000,37600,0.471,True,37,self_employed,749,15.55,15.99,6.45,36.57,6.67,3.39,15.38,HDFC Bank Diners Club Privilege Credit Card,75185.53
+U0045,road_warrior,Road Warrior,Bengaluru,1,828000,69000,35700,0.518,True,38,salaried,715,11.27,17.74,18.93,25.63,4.96,1.24,20.23,SBI Prime,55323.15
+U0046,road_warrior,Road Warrior,Delhi,1,696000,58000,36500,0.629,True,31,self_employed,736,13.73,10.38,5.49,42.29,1.79,3.66,22.66,SBI Prime,54870.45
+U0047,road_warrior,Road Warrior,Coimbatore,2,612000,51000,28500,0.558,True,40,salaried,743,9.06,21.72,11.03,20.13,13.67,0.81,23.58,SBI Prime,55191.0
+U0048,road_warrior,Road Warrior,Bengaluru,1,480000,40000,19100,0.477,True,27,self_employed,785,17.57,34.01,6.89,29.68,4.51,5.69,1.65,IndianOil Axis Premium,29268.94
+U0049,road_warrior,Road Warrior,Ahmedabad,1,804000,67000,36500,0.545,True,36,salaried,766,2.5,23.14,12.55,37.95,1.45,0.49,21.92,SBI Prime,55717.46
+U0050,road_warrior,Road Warrior,Surat,2,744000,62000,36400,0.588,True,29,salaried,707,0.72,18.81,4.27,47.26,2.13,5.54,21.27,SBI Prime,55414.31
+U0051,road_warrior,Road Warrior,Indore,2,600000,50000,27400,0.548,True,33,self_employed,765,9.11,26.38,9.52,27.69,5.63,13.64,8.03,SBI Prime,55335.03
+U0052,road_warrior,Road Warrior,Rajkot,3,828000,69000,34200,0.496,True,37,salaried,746,1.55,37.31,13.34,8.18,15.5,7.7,16.42,SBI Prime,56441.05
+U0053,road_warrior,Road Warrior,Kochi,2,960000,80000,42400,0.53,True,31,salaried,738,8.78,45.33,17.82,13.95,1.23,6.04,6.85,HDFC Bank Diners Club Privilege Credit Card,71781.81
+U0054,road_warrior,Road Warrior,Chandigarh,2,480000,40000,25900,0.648,True,34,self_employed,772,0.23,9.47,8.87,17.16,38.71,2.79,22.77,IndianOil Axis Premium,29909.31
+U0055,road_warrior,Road Warrior,Mysuru,3,576000,48000,23400,0.487,True,43,self_employed,785,26.21,17.52,10.18,25.25,2.59,9.73,8.52,IDFC FIRST Select,43097.99
+U0056,road_warrior,Road Warrior,Hyderabad,1,816000,68000,31800,0.468,True,33,salaried,783,4.19,28.62,15.63,44.56,0.93,1.15,4.92,SBI Prime,55763.47
+U0057,road_warrior,Road Warrior,Visakhapatnam,3,1044000,87000,47800,0.549,True,42,self_employed,734,5.62,35.09,12.33,9.73,11.15,13.03,13.05,HDFC Bank Diners Club Privilege Credit Card,71980.56
+U0058,road_warrior,Road Warrior,Ahmedabad,1,888000,74000,42500,0.574,True,30,salaried,748,3.08,28.54,8.06,18.48,12.44,9.63,19.77,SBI Prime,56441.11
+U0059,road_warrior,Road Warrior,Hyderabad,1,852000,71000,39600,0.558,True,40,salaried,766,0.71,23.66,7.27,45.74,1.53,7.24,13.85,SBI Prime,55909.98
+U0060,road_warrior,Road Warrior,Bengaluru,1,816000,68000,35300,0.519,True,45,salaried,784,4.82,29.88,18.3,27.66,9.82,5.27,4.25,SBI Prime,56065.12
+U0061,road_warrior,Road Warrior,Patna,3,516000,43000,25200,0.586,True,26,self_employed,742,6.97,24.93,4.76,18.8,22.84,6.75,14.95,IDFC FIRST Select,43236.38
+U0062,road_warrior,Road Warrior,Pune,1,1164000,97000,47200,0.487,True,32,self_employed,753,4.29,26.78,15.53,14.51,9.65,15.97,13.27,HDFC Bank Diners Club Privilege Credit Card,72486.5
+U0063,road_warrior,Road Warrior,Jaipur,2,708000,59000,28900,0.49,True,40,self_employed,725,2.5,20.07,5.8,41.41,6.87,2.68,20.67,SBI Prime,55122.73
+U0064,road_warrior,Road Warrior,Lucknow,2,744000,62000,29200,0.471,True,35,self_employed,723,1.36,56.96,9.16,15.32,7.7,4.6,4.9,SBI Prime,57072.74
+U0065,road_warrior,Road Warrior,Indore,2,576000,48000,23200,0.483,True,39,salaried,778,6.83,10.81,28.28,27.08,3.96,13.49,9.55,IDFC FIRST Select,43164.53
+U0066,road_warrior,Road Warrior,Madurai,3,768000,64000,38200,0.596,True,33,salaried,795,9.9,7.53,4.53,61.03,5.21,0.98,10.82,SBI Prime,54738.96
+U0067,road_warrior,Road Warrior,Mysuru,3,732000,61000,38000,0.624,True,37,salaried,754,10.75,24.77,1.58,47.96,0.86,2.43,11.65,SBI Prime,55908.34
+U0068,road_warrior,Road Warrior,Chandigarh,2,924000,77000,48600,0.632,True,36,salaried,785,1.24,26.82,8.8,27.07,20.31,1.47,14.29,HDFC Bank Diners Club Privilege Credit Card,74230.88
+U0069,road_warrior,Road Warrior,Madurai,3,636000,53000,32000,0.605,True,44,salaried,766,0.59,16.68,11.81,34.37,1.57,12.45,22.53,SBI Prime,55061.89
+U0070,road_warrior,Road Warrior,Vadodara,3,780000,65000,29700,0.457,True,38,self_employed,739,1.1,26.94,11.14,15.62,30.49,4.57,10.14,SBI Prime,55526.53
+U0071,road_warrior,Road Warrior,Mysuru,3,780000,65000,30900,0.475,True,39,salaried,767,11.46,16.87,19.04,27.01,5.84,7.0,12.78,SBI Prime,55036.59
+U0072,road_warrior,Road Warrior,Coimbatore,2,1116000,93000,54700,0.588,True,34,salaried,801,1.46,27.91,4.92,29.42,17.03,4.44,14.82,HDFC Bank Diners Club Privilege Credit Card,75286.18
+U0073,road_warrior,Road Warrior,Chandigarh,2,996000,83000,50000,0.602,True,34,salaried,757,10.9,49.67,10.44,16.73,1.4,0.79,10.07,HDFC Bank Diners Club Privilege Credit Card,73353.05
+U0074,foodie,Foodie,Kolkata,1,660000,55000,35000,0.636,True,27,self_employed,771,4.71,3.38,14.86,0.4,58.51,10.91,7.23,SBI Prime,54360.3
+U0075,foodie,Foodie,Hyderabad,1,552000,46000,25000,0.543,True,30,salaried,637,13.24,5.64,37.85,7.03,22.76,3.09,10.39,IDFC FIRST Select,43048.1
+U0076,foodie,Foodie,Mumbai,1,576000,48000,31500,0.656,False,27,salaried,747,24.26,2.0,28.3,9.55,21.97,3.2,10.72,IDFC FIRST Select,43151.67
+U0077,foodie,Foodie,Hyderabad,1,420000,35000,20300,0.579,False,30,salaried,723,11.48,2.0,21.69,1.41,44.98,11.59,6.85,HSBC Live+,29787.43
+U0078,foodie,Foodie,Mumbai,1,432000,36000,18800,0.521,True,37,salaried,711,11.86,9.41,19.15,11.55,36.37,8.65,3.01,HSBC Live+,28350.38
+U0079,foodie,Foodie,Hyderabad,1,492000,41000,27900,0.68,True,32,salaried,723,1.32,3.17,30.06,19.69,8.5,1.25,36.01,HSBC Live+,33131.26
+U0080,foodie,Foodie,Kolkata,1,588000,49000,34000,0.694,False,27,self_employed,657,5.88,2.0,37.99,0.68,35.39,6.45,11.61,IDFC FIRST Select,43259.33
+U0081,foodie,Foodie,Chennai,1,420000,35000,20700,0.59,False,33,salaried,713,15.95,2.8,10.85,4.68,18.62,19.04,28.06,IndianOil Axis Premium,30505.53
+U0082,foodie,Foodie,Pune,1,732000,61000,40000,0.656,False,27,salaried,733,8.1,2.96,33.38,6.9,18.22,0.58,29.86,SBI Prime,54462.38
+U0083,foodie,Foodie,Delhi,1,504000,42000,25600,0.61,False,23,salaried,768,8.48,2.0,30.36,25.94,24.47,2.5,6.25,IDFC FIRST Select,43143.66
+U0084,foodie,Foodie,Ahmedabad,1,756000,63000,33300,0.529,False,24,self_employed,705,5.16,2.0,48.95,8.88,16.9,3.48,14.63,SBI Prime,54261.69
+U0085,foodie,Foodie,Chennai,1,840000,70000,48500,0.693,True,23,salaried,696,27.16,0.11,26.47,0.73,34.52,0.91,10.1,HSBC Live+,54589.49
+U0086,foodie,Foodie,Pune,1,468000,39000,20400,0.522,True,27,salaried,704,2.53,0.55,26.14,28.6,20.33,9.24,12.61,HSBC Live+,28955.79
+U0087,foodie,Foodie,Bengaluru,1,504000,42000,29900,0.712,False,29,self_employed,750,3.17,0.73,40.13,21.97,7.32,16.94,9.74,IDFC FIRST Select,43363.54
+U0088,foodie,Foodie,Hyderabad,1,780000,65000,33900,0.522,True,35,self_employed,732,5.78,0.67,24.38,22.37,38.31,3.94,4.55,SBI Prime,54190.37
+U0089,foodie,Foodie,Ahmedabad,1,456000,38000,26800,0.705,True,30,self_employed,703,25.04,11.49,7.68,5.97,21.62,17.05,11.15,HSBC Live+,32552.39
+U0090,foodie,Foodie,Ahmedabad,1,684000,57000,29400,0.516,False,28,self_employed,738,11.1,0.03,18.06,17.23,26.82,15.45,11.31,SBI Prime,54059.52
+U0091,foodie,Foodie,Ahmedabad,1,384000,32000,19600,0.613,False,32,salaried,723,5.87,2.0,32.17,5.92,25.38,13.51,15.15,IndianOil Axis Premium,28334.44
+U0092,foodie,Foodie,Mumbai,1,648000,54000,28500,0.528,True,23,salaried,752,4.34,23.51,21.44,0.13,21.74,5.13,23.71,SBI Prime,55273.6
+U0093,foodie,Foodie,Delhi,1,588000,49000,31400,0.64,True,29,self_employed,698,5.93,30.85,15.49,7.73,12.12,14.49,13.39,IDFC FIRST Select,43736.17
+U0094,foodie,Foodie,Chennai,1,564000,47000,32200,0.685,False,32,salaried,710,7.12,2.0,13.81,8.73,36.46,19.19,12.69,IDFC FIRST Select,42846.31
+U0095,foodie,Foodie,Chennai,1,456000,38000,20600,0.543,True,23,salaried,708,8.05,5.46,35.84,8.68,24.63,6.68,10.66,HSBC Live+,32066.04
+U0096,foodie,Foodie,Kolkata,1,480000,40000,21300,0.533,False,33,self_employed,673,15.59,2.2,22.57,6.6,30.24,0.4,22.4,HSBC Live+,31378.63
+U0097,foodie,Foodie,Chennai,1,564000,47000,31000,0.659,False,30,salaried,730,11.14,0.3,35.56,5.48,28.74,12.71,6.07,IDFC FIRST Select,43086.06
+U0098,foodie,Foodie,Bengaluru,1,576000,48000,28600,0.597,False,27,salaried,729,8.6,0.53,24.62,9.19,36.27,4.9,15.89,IDFC FIRST Select,42915.58
+U0099,foodie,Foodie,Hyderabad,1,852000,71000,38700,0.545,False,31,salaried,722,12.95,2.0,30.48,8.84,25.4,3.41,16.92,SBI Prime,54360.92
+U0100,foodie,Foodie,Hyderabad,1,540000,45000,27300,0.606,False,38,salaried,713,7.9,2.0,53.49,1.15,22.58,4.21,8.67,IDFC FIRST Select,43204.04
+U0101,foodie,Foodie,Bengaluru,1,876000,73000,42500,0.582,False,29,salaried,677,16.86,0.58,19.43,11.3,40.59,3.41,7.83,SBI Prime,54322.0
+U0102,foodie,Foodie,Delhi,1,600000,50000,35300,0.706,False,29,salaried,707,10.19,2.0,25.28,1.3,36.13,7.16,17.94,SBI Prime,54288.62
+U0103,foodie,Foodie,Mumbai,1,528000,44000,22900,0.52,False,27,salaried,710,8.88,0.78,42.35,4.59,26.42,2.68,14.3,IDFC FIRST Select,42858.46
+U0104,foodie,Foodie,Pune,1,540000,45000,26600,0.591,True,25,salaried,695,11.12,2.84,50.07,1.73,8.21,4.55,21.48,IDFC FIRST Select,43148.05
+U0105,foodie,Foodie,Bengaluru,1,444000,37000,26200,0.708,True,32,self_employed,715,36.25,5.61,43.46,2.5,8.07,0.03,4.08,HSBC Live+,45091.47
+U0106,foodie,Foodie,Ahmedabad,1,576000,48000,27000,0.563,False,25,salaried,734,10.91,2.0,45.76,0.75,21.72,10.72,8.14,IDFC FIRST Select,43046.68
+U0107,foodie,Foodie,Delhi,1,612000,51000,25900,0.507,False,29,self_employed,781,26.04,1.92,19.68,1.76,36.82,8.36,5.42,SBI Prime,54112.77
+U0108,foodie,Foodie,Hyderabad,1,408000,34000,17100,0.503,True,27,salaried,726,13.49,8.75,49.72,4.68,9.49,0.79,13.08,HSBC Live+,33172.1
+U0109,online_shopper,Online Shopper,Indore,2,384000,32000,23600,0.738,True,28,salaried,738,7.6,0.3,19.69,2.72,25.98,14.56,29.15,IndianOil Axis Premium,30442.68
+U0110,online_shopper,Online Shopper,Bengaluru,1,300000,25000,18000,0.72,True,28,self_employed,727,11.32,5.33,17.59,2.18,31.51,25.77,6.3,IndianOil Axis Premium,28018.71
+U0111,online_shopper,Online Shopper,Kolkata,1,756000,63000,44100,0.7,False,31,salaried,670,7.26,1.21,4.13,4.0,47.38,13.37,22.65,SBI Prime,54364.33
+U0112,online_shopper,Online Shopper,Jaipur,2,528000,44000,30600,0.694,False,24,self_employed,730,14.19,2.0,5.96,4.21,32.07,14.15,27.42,IDFC FIRST Select,42617.27
+U0113,online_shopper,Online Shopper,Mumbai,1,420000,35000,27200,0.777,True,25,salaried,732,10.53,1.0,36.11,8.36,18.79,14.89,10.32,HSBC Live+,37125.17
+U0114,online_shopper,Online Shopper,Coimbatore,2,792000,66000,36700,0.556,True,23,self_employed,810,26.91,0.19,2.84,0.79,35.74,25.57,7.96,SBI Prime,54143.67
+U0115,online_shopper,Online Shopper,Kochi,2,672000,56000,43300,0.773,False,25,salaried,725,2.65,1.98,3.66,0.15,35.26,11.98,44.32,SBI Prime,54415.92
+U0116,online_shopper,Online Shopper,Kolkata,1,540000,45000,30300,0.674,False,28,self_employed,740,4.77,0.1,6.56,3.34,57.96,5.95,21.32,IDFC FIRST Select,42585.81
+U0117,online_shopper,Online Shopper,Lucknow,2,300000,25000,17600,0.705,True,30,salaried,728,6.79,0.52,5.23,13.74,52.67,2.69,18.36,IndianOil Axis Premium,28150.14
+U0118,online_shopper,Online Shopper,Lucknow,2,588000,49000,36000,0.734,True,23,self_employed,693,9.62,0.19,15.21,1.54,32.53,19.88,21.03,IDFC FIRST Select,42796.56
+U0119,online_shopper,Online Shopper,Pune,1,336000,28000,16400,0.585,False,30,salaried,766,11.39,2.0,14.94,3.21,57.56,8.19,2.71,IndianOil Axis Premium,27290.46
+U0120,online_shopper,Online Shopper,Mumbai,1,444000,37000,21000,0.568,False,32,salaried,754,19.96,0.89,11.18,5.2,39.84,7.31,15.62,HSBC Live+,29754.88
+U0121,online_shopper,Online Shopper,Kochi,2,420000,35000,23400,0.669,True,28,self_employed,755,1.39,0.0,8.4,7.61,40.66,17.41,24.53,IndianOil Axis Premium,29395.71
+U0122,online_shopper,Online Shopper,Chennai,1,816000,68000,45700,0.672,False,34,salaried,703,0.97,0.74,3.05,18.94,51.41,6.55,18.34,SBI Prime,54374.92
+U0123,online_shopper,Online Shopper,Ahmedabad,1,660000,55000,42600,0.775,False,23,salaried,776,41.46,0.83,0.92,9.84,34.5,1.97,10.48,SBI Prime,54347.35
+U0124,online_shopper,Online Shopper,Chennai,1,348000,29000,21400,0.738,False,22,salaried,685,23.17,2.0,3.59,3.69,29.04,15.19,23.32,IndianOil Axis Premium,30839.44
+U0125,online_shopper,Online Shopper,Jaipur,2,420000,35000,22900,0.655,False,20,salaried,749,5.47,2.0,15.48,0.64,45.69,13.55,17.17,IndianOil Axis Premium,29056.35
+U0126,online_shopper,Online Shopper,Pune,1,624000,52000,39300,0.756,True,32,salaried,801,28.61,2.06,21.54,0.01,40.6,3.92,3.26,SBI Prime,54374.67
+U0127,online_shopper,Online Shopper,Delhi,1,636000,53000,38400,0.725,True,29,salaried,699,8.0,4.82,21.05,7.98,36.57,6.77,14.81,SBI Prime,54540.66
+U0128,online_shopper,Online Shopper,Coimbatore,2,444000,37000,26500,0.716,True,26,self_employed,712,16.58,8.15,19.77,6.97,22.32,6.78,19.43,HSBC Live+,33544.98
+U0129,online_shopper,Online Shopper,Surat,2,612000,51000,35900,0.703,False,28,salaried,734,11.92,2.0,7.51,1.23,32.08,16.27,28.99,SBI Prime,54274.93
+U0130,online_shopper,Online Shopper,Delhi,1,480000,40000,24200,0.604,False,22,salaried,714,5.96,1.15,4.64,13.62,67.84,4.84,1.95,IndianOil Axis Premium,27741.76
+U0131,online_shopper,Online Shopper,Delhi,1,552000,46000,34800,0.756,True,36,self_employed,681,1.59,11.61,30.25,3.05,35.76,6.99,10.75,IDFC FIRST Select,43519.5
+U0132,online_shopper,Online Shopper,Lucknow,2,528000,44000,33600,0.764,False,27,self_employed,733,8.11,2.0,18.82,2.04,45.66,8.32,15.05,IDFC FIRST Select,42918.22
+U0133,online_shopper,Online Shopper,Hyderabad,1,660000,55000,30300,0.551,False,27,salaried,697,4.41,1.64,9.75,10.59,48.21,11.76,13.64,SBI Prime,54168.22
+U0134,online_shopper,Online Shopper,Hyderabad,1,312000,26000,18400,0.707,False,29,salaried,745,7.39,2.0,12.1,11.08,41.04,3.6,22.79,IndianOil Axis Premium,28727.26
+U0135,online_shopper,Online Shopper,Pune,1,300000,25000,18000,0.719,False,28,salaried,700,20.05,2.0,11.09,3.96,30.37,10.54,21.99,IndianOil Axis Premium,29547.23
+U0136,online_shopper,Online Shopper,Mumbai,1,360000,30000,19500,0.65,True,27,salaried,779,19.88,1.63,16.63,5.06,23.49,13.53,19.78,IndianOil Axis Premium,29755.31
+U0137,online_shopper,Online Shopper,Delhi,1,360000,30000,17600,0.585,False,23,salaried,705,7.03,2.99,10.58,4.7,61.08,9.57,4.05,IndianOil Axis Premium,27295.15
+U0138,online_shopper,Online Shopper,Coimbatore,2,708000,59000,36700,0.622,True,28,salaried,721,11.0,12.73,18.44,1.75,40.6,9.17,6.31,SBI Prime,55017.2
+U0139,online_shopper,Online Shopper,Jaipur,2,312000,26000,16800,0.646,True,34,salaried,756,17.22,20.08,4.25,17.67,20.4,10.75,9.63,IndianOil Axis Premium,28826.08
+U0140,online_shopper,Online Shopper,Lucknow,2,828000,69000,46300,0.671,True,32,salaried,692,10.97,2.97,5.34,12.58,52.14,10.35,5.65,SBI Prime,54557.08
+U0141,online_shopper,Online Shopper,Kochi,2,696000,58000,41700,0.718,False,33,self_employed,739,21.97,2.0,3.39,12.37,35.06,4.49,20.72,SBI Prime,54412.58
+U0142,online_shopper,Online Shopper,Hyderabad,1,528000,44000,32300,0.735,True,24,self_employed,772,14.97,7.61,21.46,1.12,33.23,7.8,13.81,IDFC FIRST Select,43082.18
+U0143,online_shopper,Online Shopper,Kochi,2,300000,25000,14100,0.563,False,23,salaried,678,0.65,2.0,6.12,15.0,46.38,15.17,14.68,IndianOil Axis Premium,27067.6
+U0144,online_shopper,Online Shopper,Chandigarh,2,528000,44000,28500,0.648,False,26,salaried,736,2.73,2.0,18.07,2.6,40.45,10.12,24.03,IDFC FIRST Select,42733.5
+U0145,online_shopper,Online Shopper,Chennai,1,300000,25000,17400,0.696,False,27,salaried,738,1.85,2.0,5.63,0.28,45.18,35.15,9.91,IndianOil Axis Premium,27457.49
+U0146,online_shopper,Online Shopper,Kolkata,1,516000,43000,28900,0.672,False,31,self_employed,755,8.11,0.15,4.55,0.03,57.53,24.59,5.04,IDFC FIRST Select,42388.04
+U0147,frequent_flyer,Frequent Flyer,Ahmedabad,1,3108000,259000,146000,0.564,True,31,self_employed,764,1.9,4.72,7.26,59.02,7.77,3.28,16.05,AU Zenith+,168238.37
+U0148,frequent_flyer,Frequent Flyer,Pune,1,1296000,108000,56200,0.52,True,53,salaried,755,1.87,0.3,11.94,22.69,23.93,16.55,22.72,Axis SELECT,92472.65
+U0149,frequent_flyer,Frequent Flyer,Bengaluru,1,936000,78000,32000,0.41,False,41,self_employed,794,0.72,1.58,15.33,24.4,35.28,3.55,19.14,HDFC Bank Diners Club Privilege Credit Card,72465.44
+U0150,frequent_flyer,Frequent Flyer,Bengaluru,1,912000,76000,41100,0.541,False,40,self_employed,789,18.92,2.0,16.99,35.78,10.27,10.04,6.0,HDFC Bank Diners Club Privilege Credit Card,75730.6
+U0151,frequent_flyer,Frequent Flyer,Hyderabad,1,1224000,102000,58700,0.576,True,35,self_employed,789,9.5,0.54,21.2,29.82,7.37,25.36,6.21,Axis SELECT,92255.11
+U0152,frequent_flyer,Frequent Flyer,Chennai,1,1368000,114000,53600,0.471,False,31,self_employed,792,6.24,2.0,7.23,36.18,40.05,0.3,8.0,Axis SELECT,92691.74
+U0153,frequent_flyer,Frequent Flyer,Mumbai,1,2484000,207000,87600,0.423,True,48,salaried,774,7.63,7.11,8.33,34.15,9.19,21.46,12.13,AU Zenith+,152936.41
+U0154,frequent_flyer,Frequent Flyer,Delhi,1,1296000,108000,47600,0.441,False,43,salaried,789,4.83,1.16,17.54,47.16,9.68,7.44,12.19,Axis SELECT,92121.98
+U0155,frequent_flyer,Frequent Flyer,Mumbai,1,1500000,125000,64100,0.513,True,33,self_employed,791,2.18,7.77,33.01,51.79,3.26,0.02,1.97,Axis SELECT,93339.84
+U0156,frequent_flyer,Frequent Flyer,Chennai,1,2016000,168000,75700,0.451,True,33,self_employed,771,3.16,18.65,8.11,39.84,5.28,15.09,9.87,Axis SELECT,94573.14
+U0157,frequent_flyer,Frequent Flyer,Hyderabad,1,1644000,137000,82100,0.599,False,40,salaried,826,1.48,2.0,25.64,24.77,11.89,5.81,28.41,Standard Chartered Ultimate Credit Card,99192.84
+U0158,frequent_flyer,Frequent Flyer,Ahmedabad,1,1908000,159000,70000,0.44,False,54,salaried,797,4.51,2.0,4.92,28.76,19.71,2.0,38.1,Standard Chartered Ultimate Credit Card,94653.26
+U0159,frequent_flyer,Frequent Flyer,Mumbai,1,1584000,132000,75900,0.575,False,41,salaried,759,4.5,2.0,8.39,26.56,36.59,2.68,19.28,Standard Chartered Ultimate Credit Card,96835.45
+U0160,frequent_flyer,Frequent Flyer,Hyderabad,1,1584000,132000,70100,0.531,False,32,self_employed,800,2.67,2.0,7.95,43.54,33.61,2.53,7.7,Standard Chartered Ultimate Credit Card,94838.19
+U0161,frequent_flyer,Frequent Flyer,Ahmedabad,1,2832000,236000,104600,0.443,False,41,self_employed,769,11.61,2.0,3.54,27.85,14.28,11.03,29.69,AU Zenith+,157061.42
+U0162,frequent_flyer,Frequent Flyer,Hyderabad,1,1644000,137000,71500,0.522,True,41,salaried,803,0.9,10.09,5.44,53.78,22.23,0.93,6.63,Standard Chartered Ultimate Credit Card,94145.44
+U0163,frequent_flyer,Frequent Flyer,Chennai,1,1200000,100000,46200,0.462,True,30,salaried,809,0.95,0.98,26.41,25.39,31.26,7.01,8.0,Axis SELECT,92313.17
+U0164,frequent_flyer,Frequent Flyer,Mumbai,1,1584000,132000,75800,0.574,False,42,salaried,767,7.19,2.0,6.49,51.79,11.44,17.77,3.32,Standard Chartered Ultimate Credit Card,94646.23
+U0165,frequent_flyer,Frequent Flyer,Chennai,1,2280000,190000,91500,0.482,True,41,self_employed,809,11.94,6.41,12.87,38.6,20.34,0.58,9.26,Standard Chartered Ultimate Credit Card,100895.16
+U0166,frequent_flyer,Frequent Flyer,Ahmedabad,1,2940000,245000,141200,0.577,False,47,self_employed,800,3.17,2.0,7.24,44.8,8.9,5.55,28.34,AU Zenith+,166573.93
+U0167,frequent_flyer,Frequent Flyer,Kolkata,1,948000,79000,38700,0.489,False,55,self_employed,800,0.31,2.9,4.97,56.77,15.89,10.13,9.03,HDFC Bank Diners Club Privilege Credit Card,75641.23
+U0168,frequent_flyer,Frequent Flyer,Mumbai,1,2616000,218000,111100,0.51,True,50,salaried,831,0.36,21.59,17.54,23.08,13.61,9.25,14.57,AU Zenith+,158750.64
+U0169,frequent_flyer,Frequent Flyer,Delhi,1,2076000,173000,84200,0.487,True,41,salaried,782,8.33,4.56,5.44,49.27,25.68,4.87,1.85,Standard Chartered Ultimate Credit Card,98598.93
+U0170,frequent_flyer,Frequent Flyer,Hyderabad,1,1164000,97000,40300,0.415,False,35,salaried,767,7.01,2.0,22.72,20.74,25.23,2.06,20.24,HDFC Bank Diners Club Privilege Credit Card,74023.32
+U0171,frequent_flyer,Frequent Flyer,Hyderabad,1,972000,81000,45000,0.555,True,58,salaried,763,11.47,1.75,19.69,50.16,10.71,3.16,3.06,HDFC Bank Diners Club Privilege Credit Card,77226.02
+U0172,frequent_flyer,Frequent Flyer,Delhi,1,2268000,189000,87800,0.465,True,43,self_employed,770,13.7,10.15,8.63,26.72,17.0,0.45,23.35,Standard Chartered Ultimate Credit Card,98410.35
+U0173,frequent_flyer,Frequent Flyer,Bengaluru,1,1716000,143000,73500,0.514,True,43,self_employed,784,2.42,2.56,12.59,43.61,17.38,0.88,20.56,Standard Chartered Ultimate Credit Card,96257.39
+U0174,frequent_flyer,Frequent Flyer,Bengaluru,1,2976000,248000,128300,0.517,False,42,self_employed,799,4.71,2.0,29.27,40.59,3.91,2.11,17.41,AU Zenith+,164999.49
+U0175,frequent_flyer,Frequent Flyer,Pune,1,2844000,237000,112000,0.472,True,44,self_employed,797,12.62,13.02,7.64,37.69,12.47,10.33,6.23,AU Zenith+,158950.01
+U0176,frequent_flyer,Frequent Flyer,Ahmedabad,1,2268000,189000,107300,0.567,True,41,salaried,806,6.5,8.82,11.58,15.65,44.91,3.44,9.1,Standard Chartered Ultimate Credit Card,106328.75
+U0177,young_professional,Young Professional,Kolkata,1,552000,46000,28300,0.615,False,24,salaried,711,14.31,2.0,23.36,1.35,44.78,3.22,10.98,IDFC FIRST Select,42816.06
+U0178,young_professional,Young Professional,Coimbatore,2,672000,56000,43200,0.771,False,24,self_employed,769,3.92,2.75,37.74,1.58,41.27,7.85,4.89,SBI Prime,54487.41
+U0179,young_professional,Young Professional,Surat,2,468000,39000,31900,0.817,True,25,salaried,700,10.27,1.46,7.08,14.77,9.91,18.53,37.98,IndianOil Axis Premium,33971.49
+U0180,young_professional,Young Professional,Kolkata,1,384000,32000,19200,0.601,True,24,salaried,819,11.04,37.76,17.22,2.55,9.45,9.71,12.27,IndianOil Axis Premium,29779.44
+U0181,young_professional,Young Professional,Indore,2,480000,40000,30700,0.768,False,23,salaried,735,28.17,2.0,13.98,3.79,23.78,5.34,22.94,HSBC Live+,37952.66
+U0182,young_professional,Young Professional,Kolkata,1,696000,58000,46700,0.805,True,26,salaried,677,2.24,10.25,20.4,3.51,33.93,24.15,5.52,SBI Prime,55128.53
+U0183,young_professional,Young Professional,Lucknow,2,708000,59000,35700,0.606,False,25,self_employed,668,16.54,2.0,40.1,11.58,22.38,3.65,3.75,SBI Prime,54305.25
+U0184,young_professional,Young Professional,Indore,2,684000,57000,41800,0.734,False,30,salaried,730,7.15,2.0,18.38,16.4,21.08,5.31,29.68,SBI Prime,54411.83
+U0185,young_professional,Young Professional,Pune,1,360000,30000,22400,0.747,False,21,salaried,701,8.67,2.0,6.43,19.35,25.24,17.49,20.82,IndianOil Axis Premium,29614.34
+U0186,young_professional,Young Professional,Bengaluru,1,504000,42000,27000,0.644,True,29,salaried,739,12.97,8.65,26.94,1.09,26.67,17.28,6.4,IDFC FIRST Select,42933.22
+U0187,young_professional,Young Professional,Indore,2,396000,33000,21900,0.665,False,29,salaried,729,12.26,2.0,10.88,18.78,45.06,5.62,5.4,IndianOil Axis Premium,28371.55
+U0188,young_professional,Young Professional,Delhi,1,600000,50000,33100,0.661,True,21,salaried,708,9.62,1.1,14.78,1.48,32.85,3.0,37.17,SBI Prime,54205.59
+U0189,young_professional,Young Professional,Indore,2,300000,25000,15300,0.613,True,24,salaried,676,10.69,1.33,25.0,17.9,19.73,4.22,21.13,IndianOil Axis Premium,28170.99
+U0190,young_professional,Young Professional,Jaipur,2,432000,36000,27400,0.761,True,24,salaried,649,8.75,11.72,21.32,8.52,11.98,12.49,25.22,HSBC Live+,32096.27
+U0191,young_professional,Young Professional,Chennai,1,360000,30000,18100,0.603,False,21,salaried,692,3.88,2.0,22.93,16.05,31.61,6.45,17.08,IndianOil Axis Premium,28018.9
+U0192,young_professional,Young Professional,Indore,2,360000,30000,23900,0.797,True,23,salaried,744,11.41,11.13,21.76,9.42,24.51,16.24,5.53,IndianOil Axis Premium,29152.33
+U0193,young_professional,Young Professional,Pune,1,324000,27000,16400,0.606,False,22,salaried,718,12.11,1.29,24.17,13.12,19.93,12.84,16.54,IndianOil Axis Premium,28250.98
+U0194,young_professional,Young Professional,Lucknow,2,348000,29000,18300,0.631,True,31,self_employed,660,11.85,19.99,15.04,5.53,36.58,4.79,6.22,IndianOil Axis Premium,28485.47
+U0195,young_professional,Young Professional,Ahmedabad,1,672000,56000,44000,0.786,True,28,salaried,718,3.28,1.83,28.83,20.68,13.59,24.66,7.13,SBI Prime,54374.56
+U0196,young_professional,Young Professional,Lucknow,2,384000,32000,23100,0.722,True,29,salaried,725,8.95,15.18,17.55,25.26,25.81,1.05,6.2,IndianOil Axis Premium,28893.15
+U0197,young_professional,Young Professional,Surat,2,588000,49000,33700,0.688,False,28,self_employed,675,26.9,0.07,20.76,12.44,24.44,13.08,2.31,IDFC FIRST Select,43052.49
+U0198,young_professional,Young Professional,Mumbai,1,480000,40000,31300,0.782,True,22,salaried,716,17.49,1.68,28.0,4.58,38.24,2.07,7.94,HSBC Live+,39400.82
+U0199,young_professional,Young Professional,Bengaluru,1,312000,26000,20700,0.795,False,24,salaried,712,1.94,2.0,14.21,11.74,41.23,18.73,10.15,IndianOil Axis Premium,27829.67
+U0200,young_professional,Young Professional,Chandigarh,2,684000,57000,38000,0.667,False,27,salaried,665,4.11,2.0,16.98,1.2,20.23,24.52,30.96,SBI Prime,54287.92
+U0201,young_professional,Young Professional,Lucknow,2,492000,41000,31400,0.765,False,22,salaried,725,1.26,2.0,38.56,6.35,34.96,6.12,10.75,HSBC Live+,37630.84
+U0202,young_professional,Young Professional,Coimbatore,2,636000,53000,40700,0.767,False,28,salaried,733,22.66,2.0,5.97,11.39,31.97,19.4,6.61,SBI Prime,54348.8
+U0203,young_professional,Young Professional,Pune,1,396000,33000,25600,0.777,False,25,salaried,753,7.37,2.0,6.19,1.65,56.05,10.37,16.37,IndianOil Axis Premium,29623.24
+U0204,young_professional,Young Professional,Jaipur,2,312000,26000,15800,0.608,False,24,salaried,752,11.79,0.25,8.73,8.44,27.48,5.46,37.85,IndianOil Axis Premium,29375.79
+U0205,young_professional,Young Professional,Coimbatore,2,516000,43000,26000,0.605,True,28,salaried,655,1.47,1.18,17.75,8.88,10.59,31.72,28.41,IDFC FIRST Select,42625.37
+U0206,young_professional,Young Professional,Lucknow,2,384000,32000,19900,0.621,True,27,salaried,672,2.83,4.74,13.01,21.06,45.23,4.63,8.5,IndianOil Axis Premium,27654.64
+U0207,young_professional,Young Professional,Ahmedabad,1,504000,42000,29000,0.691,False,24,salaried,731,16.39,2.0,16.01,4.59,40.3,14.92,5.79,IDFC FIRST Select,42728.45
+U0208,young_professional,Young Professional,Ahmedabad,1,480000,40000,31400,0.785,False,29,salaried,731,11.64,1.21,13.48,16.31,34.14,16.21,7.01,HSBC Live+,32967.38
+U0209,young_professional,Young Professional,Kolkata,1,312000,26000,20900,0.803,True,22,salaried,730,6.67,0.54,22.86,15.54,34.93,12.45,7.01,IndianOil Axis Premium,27877.72
+U0210,young_professional,Young Professional,Nagpur,2,480000,40000,25300,0.633,False,27,salaried,864,3.09,2.0,44.36,10.48,28.59,0.02,11.46,HSBC Live+,36046.2
+U0211,young_professional,Young Professional,Chennai,1,396000,33000,23300,0.705,False,27,self_employed,733,7.24,2.0,42.96,14.29,14.83,9.63,9.05,IndianOil Axis Premium,28501.04
+U0212,young_professional,Young Professional,Kolkata,1,540000,45000,34600,0.769,True,25,salaried,756,32.07,6.45,11.86,3.57,14.61,2.09,29.35,IDFC FIRST Select,43036.2
+U0213,young_professional,Young Professional,Pune,1,312000,26000,17300,0.665,False,26,salaried,748,13.33,2.0,41.89,0.53,24.9,10.43,6.92,IndianOil Axis Premium,27860.53
+U0214,young_professional,Young Professional,Bengaluru,1,672000,56000,45600,0.815,True,22,salaried,737,23.89,2.8,26.16,8.86,36.96,0.11,1.22,SBI Prime,54564.45
+U0215,young_professional,Young Professional,Mumbai,1,336000,28000,17200,0.613,True,28,salaried,697,14.53,0.59,15.23,5.02,9.83,29.99,24.81,IndianOil Axis Premium,29240.58
+U0216,young_professional,Young Professional,Bengaluru,1,372000,31000,22200,0.716,False,25,salaried,740,6.38,2.0,30.24,2.75,26.88,17.88,13.87,IndianOil Axis Premium,28756.25
+U0217,family_spender,Family Spender,Lucknow,2,564000,47000,28600,0.609,True,36,self_employed,722,16.42,32.46,12.57,1.44,22.65,12.19,2.27,IDFC FIRST Select,43477.38
+U0218,family_spender,Family Spender,Visakhapatnam,3,1344000,112000,67300,0.601,True,46,self_employed,742,27.04,5.74,11.39,23.4,12.21,8.45,11.77,Axis SELECT,93533.0
+U0219,family_spender,Family Spender,Madurai,3,540000,45000,27500,0.612,True,35,salaried,731,53.61,11.22,7.09,2.97,9.08,16.0,0.03,IDFC FIRST Select,42769.49
+U0220,family_spender,Family Spender,Kolkata,1,924000,77000,47500,0.617,True,31,self_employed,750,10.27,4.67,12.17,13.26,41.47,15.46,2.7,HDFC Bank Diners Club Privilege Credit Card,72947.09
+U0221,family_spender,Family Spender,Chennai,1,732000,61000,44200,0.725,True,30,salaried,816,21.57,11.63,13.13,10.97,13.84,12.27,16.59,SBI Prime,55198.61
+U0222,family_spender,Family Spender,Rajkot,3,684000,57000,38800,0.68,True,43,salaried,690,20.42,13.68,5.26,12.45,19.35,19.24,9.6,SBI Prime,55132.42
+U0223,family_spender,Family Spender,Madurai,3,996000,83000,50500,0.609,True,32,salaried,768,22.51,9.69,18.68,16.45,16.18,5.77,10.72,HDFC Bank Diners Club Privilege Credit Card,75891.55
+U0224,family_spender,Family Spender,Delhi,1,768000,64000,43900,0.687,False,50,self_employed,698,26.92,2.0,28.5,6.47,12.83,17.45,5.83,SBI Prime,54410.09
+U0225,family_spender,Family Spender,Kochi,2,972000,81000,53300,0.658,True,28,salaried,733,17.7,19.54,24.88,1.25,31.58,3.72,1.33,HDFC Bank Diners Club Privilege Credit Card,72780.56
+U0226,family_spender,Family Spender,Pune,1,900000,75000,45600,0.607,True,50,salaried,780,42.43,2.26,12.36,3.61,12.8,23.74,2.8,HDFC Bank Diners Club Privilege Credit Card,75050.78
+U0227,family_spender,Family Spender,Ahmedabad,1,924000,77000,51400,0.667,True,41,salaried,749,55.32,10.17,5.49,8.92,9.25,6.11,4.74,HDFC Bank Diners Club Privilege Credit Card,78668.03
+U0228,family_spender,Family Spender,Nagpur,2,1284000,107000,65600,0.613,True,39,salaried,716,32.63,12.74,23.18,6.42,8.66,7.29,9.08,Axis SELECT,94306.69
+U0229,family_spender,Family Spender,Kochi,2,516000,43000,25600,0.595,False,36,salaried,724,6.8,2.0,8.74,25.01,29.28,13.15,15.02,IDFC FIRST Select,42799.69
+U0230,family_spender,Family Spender,Madurai,3,1428000,119000,83600,0.702,False,42,salaried,770,26.88,2.0,5.41,12.28,15.88,24.41,13.14,Standard Chartered Ultimate Credit Card,93895.67
+U0231,family_spender,Family Spender,Chandigarh,2,972000,81000,59800,0.739,True,39,salaried,726,34.5,20.14,15.19,4.26,12.15,4.93,8.83,HDFC Bank Diners Club Privilege Credit Card,76839.37
+U0232,family_spender,Family Spender,Vadodara,3,1080000,90000,55800,0.619,True,46,salaried,754,11.78,10.21,8.97,23.95,15.47,24.87,4.75,HDFC Bank Diners Club Privilege Credit Card,75152.06
+U0233,family_spender,Family Spender,Kochi,2,1164000,97000,70700,0.729,True,40,salaried,750,23.8,9.2,13.53,4.08,34.57,7.51,7.31,HDFC Bank Diners Club Privilege Credit Card,76835.07
+U0234,family_spender,Family Spender,Mysuru,3,1356000,113000,71900,0.636,True,40,salaried,730,28.62,14.55,11.06,5.05,17.06,20.18,3.48,Axis SELECT,94455.29
+U0235,family_spender,Family Spender,Indore,2,1008000,84000,57800,0.688,True,37,salaried,812,46.7,2.15,12.91,8.1,19.5,7.23,3.41,HDFC Bank Diners Club Privilege Credit Card,78836.2
+U0236,family_spender,Family Spender,Jaipur,2,696000,58000,42100,0.727,True,39,salaried,765,41.07,6.43,9.37,14.07,6.45,19.15,3.46,SBI Prime,54709.3
+U0237,family_spender,Family Spender,Chennai,1,1236000,103000,69000,0.67,True,41,self_employed,688,20.29,25.97,5.67,4.62,17.89,15.77,9.79,Axis SELECT,95378.4
+U0238,family_spender,Family Spender,Bhopal,3,480000,40000,25800,0.644,True,29,salaried,751,9.47,35.87,9.49,12.29,16.48,15.24,1.16,IndianOil Axis Premium,30098.76
+U0239,family_spender,Family Spender,Lucknow,2,1044000,87000,53900,0.62,True,31,salaried,728,21.83,11.55,2.88,16.53,30.84,9.49,6.88,HDFC Bank Diners Club Privilege Credit Card,75868.06
+U0240,family_spender,Family Spender,Surat,2,492000,41000,29400,0.717,False,44,salaried,771,28.32,2.53,12.23,21.09,11.82,10.76,13.25,HSBC Live+,36656.58
+U0241,family_spender,Family Spender,Mysuru,3,516000,43000,32200,0.749,True,41,salaried,722,12.87,17.74,5.74,3.96,27.18,30.19,2.32,IDFC FIRST Select,43070.27
+U0242,family_spender,Family Spender,Patna,3,1308000,109000,76500,0.702,True,38,salaried,745,16.91,5.8,36.66,11.71,5.64,17.76,5.52,Axis SELECT,93865.18
+U0243,family_spender,Family Spender,Vadodara,3,828000,69000,50300,0.729,True,40,salaried,762,20.26,8.52,23.12,7.55,4.33,34.54,1.68,SBI Prime,55046.6
+U0244,family_spender,Family Spender,Bhopal,3,588000,49000,36300,0.742,True,42,salaried,772,15.5,6.38,15.57,14.48,31.03,14.63,2.41,IDFC FIRST Select,43306.24
+U0245,family_spender,Family Spender,Ahmedabad,1,1020000,85000,62700,0.737,True,36,salaried,712,33.29,21.55,8.05,8.65,14.31,10.93,3.22,HDFC Bank Diners Club Privilege Credit Card,76950.07
+U0246,family_spender,Family Spender,Surat,2,1176000,98000,60200,0.615,True,35,salaried,738,37.79,9.43,5.13,15.55,5.21,24.3,2.59,HDFC Bank Diners Club Privilege Credit Card,78130.11
+U0247,family_spender,Family Spender,Surat,2,612000,51000,36900,0.724,True,41,salaried,732,8.67,17.81,4.12,30.68,32.45,2.96,3.31,SBI Prime,55379.25
+U0248,family_spender,Family Spender,Mysuru,3,924000,77000,47300,0.614,True,34,salaried,728,21.0,10.02,6.65,7.12,39.5,12.21,3.5,HDFC Bank Diners Club Privilege Credit Card,73443.62
+U0249,family_spender,Family Spender,Surat,2,768000,64000,40500,0.633,True,42,salaried,799,23.71,14.37,9.84,1.48,22.33,9.25,19.02,SBI Prime,55277.98
+U0250,family_spender,Family Spender,Coimbatore,2,708000,59000,40600,0.688,True,29,salaried,758,25.26,5.67,14.85,3.97,11.23,16.85,22.17,SBI Prime,54623.06
+U0251,family_spender,Family Spender,Kochi,2,600000,50000,29000,0.58,False,46,salaried,708,18.75,2.0,8.85,12.32,34.52,11.02,12.54,SBI Prime,54166.43
+U0252,family_spender,Family Spender,Bhopal,3,540000,45000,28600,0.636,True,42,salaried,773,21.41,20.88,4.3,15.25,15.71,14.7,7.75,IDFC FIRST Select,43226.89
+U0253,family_spender,Family Spender,Patna,3,600000,50000,29400,0.587,True,41,salaried,809,13.9,25.06,9.56,10.6,23.01,9.23,8.64,SBI Prime,55397.82
+U0254,family_spender,Family Spender,Coimbatore,2,1044000,87000,61000,0.701,True,45,self_employed,779,30.38,26.87,4.25,19.19,4.71,10.82,3.78,HDFC Bank Diners Club Privilege Credit Card,77679.46
+U0255,hni,HNI,Ahmedabad,1,5892000,491000,220900,0.45,True,61,self_employed,796,11.3,0.54,23.59,46.66,3.22,1.74,12.95,HDFC Bank INFINIA Metal Credit Card,688657.69
+U0256,hni,HNI,Hyderabad,1,3684000,307000,129800,0.423,True,56,salaried,805,1.49,5.78,19.89,27.06,21.06,12.51,12.21,HDFC Bank INFINIA Metal Credit Card,320060.71
+U0257,hni,HNI,Mumbai,1,3060000,255000,113200,0.444,True,35,self_employed,834,4.36,2.26,15.86,46.54,12.71,2.02,16.25,AU Zenith+,160301.41
+U0258,hni,HNI,Chennai,1,6900000,575000,272000,0.473,True,37,self_employed,815,3.93,1.97,13.82,45.7,6.33,2.59,25.66,HDFC Bank INFINIA Metal Credit Card,725115.54
+U0259,hni,HNI,Hyderabad,1,3672000,306000,98100,0.32,True,43,salaried,822,5.71,7.09,33.78,30.03,4.3,5.59,13.5,HDFC Bank INFINIA Metal Credit Card,305070.46
+U0260,hni,HNI,Bengaluru,1,2148000,179000,64800,0.362,True,48,salaried,821,1.16,14.85,5.21,47.11,5.54,6.94,19.19,Axis SELECT,93800.87
+U0261,hni,HNI,Delhi,1,2388000,199000,97600,0.49,True,52,self_employed,792,3.83,30.12,2.74,8.1,21.2,0.89,33.12,Axis SELECT,98447.86
+U0262,hni,HNI,Chennai,1,6600000,550000,195300,0.355,True,42,self_employed,826,1.59,10.3,3.17,33.47,16.04,1.26,34.17,HDFC Bank INFINIA Metal Credit Card,453183.25
+U0263,hni,HNI,Ahmedabad,1,5016000,418000,170800,0.409,True,49,salaried,762,11.43,13.23,16.07,31.02,5.45,2.75,20.05,HDFC Bank INFINIA Metal Credit Card,461507.68
+U0264,hni,HNI,Ahmedabad,1,6132000,511000,168800,0.33,True,41,salaried,806,6.5,5.43,21.94,30.41,11.85,0.12,23.75,HDFC Bank INFINIA Metal Credit Card,428605.09
+U0265,hni,HNI,Pune,1,2952000,246000,100200,0.407,True,43,salaried,806,6.64,19.83,14.55,34.92,2.68,6.88,14.5,AU Zenith+,158032.84
+U0266,hni,HNI,Chennai,1,1932000,161000,79600,0.494,True,36,salaried,784,4.28,5.7,6.34,21.88,9.1,0.79,51.91,Standard Chartered Ultimate Credit Card,97695.46
+U0267,hni,HNI,Hyderabad,1,3384000,282000,103200,0.366,True,40,self_employed,842,0.1,1.62,11.12,47.83,18.49,0.09,20.75,AU Zenith+,157601.39
+U0268,hni,HNI,Pune,1,3252000,271000,82800,0.305,True,37,salaried,787,8.81,10.19,27.85,4.02,19.77,24.6,4.76,AU Zenith+,150597.73
+U0269,hni,HNI,Ahmedabad,1,2580000,215000,84800,0.394,True,40,salaried,801,1.41,11.36,24.7,26.12,2.98,0.18,33.25,AU Zenith+,155164.77
+U0270,hni,HNI,Chennai,1,6660000,555000,203700,0.367,True,56,self_employed,830,6.23,0.06,13.71,37.32,26.54,5.54,10.6,HDFC Bank INFINIA Metal Credit Card,538669.61
+U0271,hni,HNI,Ahmedabad,1,5796000,483000,150600,0.312,True,40,salaried,849,8.08,19.45,12.41,37.2,0.43,9.26,13.17,HDFC Bank INFINIA Metal Credit Card,434641.69
+U0272,hni,HNI,Kolkata,1,3648000,304000,118300,0.389,True,65,salaried,788,18.95,10.44,14.76,19.7,13.77,0.19,22.19,HDFC Bank INFINIA Metal Credit Card,350042.65
+U0273,hni,HNI,Delhi,1,3852000,321000,129300,0.403,True,51,self_employed,836,10.13,4.31,14.98,28.47,5.78,0.53,35.8,HDFC Bank INFINIA Metal Credit Card,368023.77
+U0274,hni,HNI,Pune,1,2340000,195000,70600,0.362,True,49,self_employed,809,2.28,27.38,6.2,31.84,23.82,0.14,8.34,Axis SELECT,95627.33
+U0275,hni,HNI,Chennai,1,3204000,267000,96600,0.362,True,41,self_employed,794,21.27,0.88,20.59,16.84,3.56,7.32,29.54,AU Zenith+,157057.12
+U0276,hni,HNI,Mumbai,1,3084000,257000,127300,0.495,False,53,self_employed,820,25.08,2.02,24.73,26.87,0.79,12.62,7.89,AU Zenith+,163637.82
+U0277,hni,HNI,Delhi,1,5280000,440000,151900,0.345,True,43,salaried,825,0.39,2.41,15.21,25.36,27.87,1.44,27.32,HDFC Bank INFINIA Metal Credit Card,338889.66
+U0278,hni,HNI,Delhi,1,3684000,307000,95200,0.31,True,48,salaried,803,1.59,4.13,21.46,19.22,5.24,30.18,18.18,HDFC Bank INFINIA Metal Credit Card,239919.33
+U0279,hni,HNI,Kolkata,1,4296000,358000,138800,0.388,True,65,self_employed,818,0.1,12.94,18.56,43.5,5.73,3.91,15.26,HDFC Bank INFINIA Metal Credit Card,408654.01
+U0280,hni,HNI,Pune,1,2076000,173000,56900,0.329,True,47,salaried,800,20.16,6.49,3.22,38.93,14.25,0.53,16.42,Axis SELECT,93092.35
